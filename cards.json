@@ -1,0 +1,603 @@
+[
+  {
+    "id": "01",
+    "tier": 1,
+    "name": "Rozjuszenie",
+    "effects": [
+      "F"
+    ],
+    "text": "Masz ułatwienie do ataku przeciwko sprawcy w następnej akcji.",
+    "icons": [
+      "F"
+    ],
+    "image": "cards/01.webp"
+  },
+  {
+    "id": "02",
+    "tier": 1,
+    "name": "Draśnięcie",
+    "effects": [
+      "D"
+    ],
+    "text": "Brak efektu.",
+    "icons": [
+      "D"
+    ],
+    "image": "cards/02.webp"
+  },
+  {
+    "id": "03",
+    "tier": 1,
+    "name": "Draśnięcie",
+    "effects": [
+      "D"
+    ],
+    "text": "Brak efektu.",
+    "icons": [
+      "D"
+    ],
+    "image": "cards/03.webp"
+  },
+  {
+    "id": "04",
+    "tier": 1,
+    "name": "Zamroczenie",
+    "effects": [
+      "Ko"
+    ],
+    "text": "Utrudnienie do akcji w następnej turze.",
+    "icons": [
+      "zamroczenie"
+    ],
+    "image": "cards/04.webp"
+  },
+  {
+    "id": "05",
+    "tier": 1,
+    "name": "Powalenie",
+    "effects": [
+      "Ko"
+    ],
+    "text": "Upadasz.",
+    "icons": [
+      "powalenie"
+    ],
+    "image": "cards/05.webp"
+  },
+  {
+    "id": "06",
+    "tier": 1,
+    "name": "Krwotok",
+    "effects": [
+      "Kr"
+    ],
+    "text": "Krwawienie.",
+    "icons": [
+      "Kr"
+    ],
+    "image": "cards/06.webp"
+  },
+  {
+    "id": "07",
+    "tier": 1,
+    "name": "Rana",
+    "effects": [
+      "R"
+    ],
+    "text": "1 rana.",
+    "icons": [
+      "R"
+    ],
+    "image": "cards/07.webp"
+  },
+  {
+    "id": "08",
+    "tier": 1,
+    "name": "Rana",
+    "effects": [
+      "R"
+    ],
+    "text": "1 rana.",
+    "icons": [
+      "R"
+    ],
+    "image": "cards/08.webp"
+  },
+  {
+    "id": "09",
+    "tier": 1,
+    "name": "Odsłonięcie",
+    "effects": [
+      "Ko"
+    ],
+    "text": "Następny atak lub manewr przeciwko tobie ma ułatwienie.",
+    "icons": [
+      "odsloniecie"
+    ],
+    "image": "cards/09.webp"
+  },
+  {
+    "id": "10",
+    "tier": 1,
+    "name": "Ogłuszenie",
+    "effects": [
+      "N"
+    ],
+    "text": "Tracisz przytomność.",
+    "icons": [
+      "N"
+    ],
+    "image": "cards/10.webp"
+  },
+  {
+    "id": "11",
+    "tier": 2,
+    "name": "Żądza odwetu",
+    "effects": [
+      "R",
+      "F"
+    ],
+    "text": "Masz ułatwienie do ataku przeciwko sprawcy w następnej akcji.",
+    "icons": [
+      "R",
+      "F"
+    ],
+    "image": "cards/11.webp"
+  },
+  {
+    "id": "12",
+    "tier": 2,
+    "name": "Uszkodzenie osłony",
+    "effects": [
+      "E"
+    ],
+    "text": "Rozpatrz pierwszy pasujący efekt:\nTarcza: uszkodzenie.\nPancerz: kość o stopień niżej.\nBrak ochrony: 1 rana.",
+    "icons": [
+      "E"
+    ],
+    "image": "cards/12.webp"
+  },
+  {
+    "id": "13",
+    "tier": 2,
+    "name": "Zamroczenie",
+    "effects": [
+      "Ko"
+    ],
+    "text": "Utrudnienie do akcji w następnej turze.",
+    "icons": [
+      "zamroczenie"
+    ],
+    "image": "cards/13.webp"
+  },
+  {
+    "id": "14",
+    "tier": 2,
+    "name": "Rana",
+    "effects": [
+      "R"
+    ],
+    "text": "1 rana.",
+    "icons": [
+      "R"
+    ],
+    "image": "cards/14.webp"
+  },
+  {
+    "id": "15",
+    "tier": 2,
+    "name": "Rana",
+    "effects": [
+      "R"
+    ],
+    "text": "1 rana.",
+    "icons": [
+      "R"
+    ],
+    "image": "cards/15.webp"
+  },
+  {
+    "id": "16",
+    "tier": 2,
+    "name": "Krwawiąca rana",
+    "effects": [
+      "R",
+      "Kr"
+    ],
+    "text": "Krwawienie.",
+    "icons": [
+      "R",
+      "Kr"
+    ],
+    "image": "cards/16.webp"
+  },
+  {
+    "id": "17",
+    "tier": 2,
+    "name": "Uraz kolana",
+    "effects": [
+      "R",
+      "Ur"
+    ],
+    "text": "Podniesienie się po upadku kosztuje akcję główną zamiast ruchu. Poruszasz się wolniej.",
+    "icons": [
+      "R",
+      "kolano"
+    ],
+    "image": "cards/17.webp"
+  },
+  {
+    "id": "18",
+    "tier": 2,
+    "name": "Powalający cios",
+    "effects": [
+      "R",
+      "Ko"
+    ],
+    "text": "Upadasz.",
+    "icons": [
+      "R",
+      "powalenie"
+    ],
+    "image": "cards/18.webp"
+  },
+  {
+    "id": "19",
+    "tier": 2,
+    "name": "Ogłuszający cios",
+    "effects": [
+      "R",
+      "N"
+    ],
+    "text": "Tracisz przytomność.",
+    "icons": [
+      "R",
+      "N"
+    ],
+    "image": "cards/19.webp"
+  },
+  {
+    "id": "20",
+    "tier": 2,
+    "name": "Krwawa zapaść",
+    "effects": [
+      "R",
+      "N",
+      "Kr"
+    ],
+    "text": "Tracisz przytomność i krwawisz.",
+    "icons": [
+      "R",
+      "N",
+      "Kr"
+    ],
+    "image": "cards/20.webp"
+  },
+  {
+    "id": "21",
+    "tier": 3,
+    "name": "Żądza odwetu",
+    "effects": [
+      "R",
+      "F"
+    ],
+    "text": "Masz ułatwienie do ataku przeciwko sprawcy w następnej akcji.",
+    "icons": [
+      "R",
+      "F"
+    ],
+    "image": "cards/21.webp"
+  },
+  {
+    "id": "22",
+    "tier": 3,
+    "name": "Uszkodzenie osłony",
+    "effects": [
+      "E"
+    ],
+    "text": "Rozpatrz pierwszy pasujący efekt:\nTarcza: uszkodzenie.\nPancerz: kość o stopień niżej.\nBrak ochrony: 1 rana.",
+    "icons": [
+      "E"
+    ],
+    "image": "cards/22.webp"
+  },
+  {
+    "id": "23",
+    "tier": 3,
+    "name": "Zniszczenie osłony",
+    "effects": [
+      "EE"
+    ],
+    "text": "Rozpatrz pierwszy pasujący efekt:\nTarcza: zniszczenie.\nPancerz: kość o stopień niżej i 1 rana.\nBrak ochrony: 2 rany.",
+    "icons": [
+      "EE"
+    ],
+    "image": "cards/23.webp"
+  },
+  {
+    "id": "24",
+    "tier": 3,
+    "name": "Krwawiąca rana",
+    "effects": [
+      "R",
+      "Kr"
+    ],
+    "text": "Krwawienie.",
+    "icons": [
+      "R",
+      "Kr"
+    ],
+    "image": "cards/24.webp"
+  },
+  {
+    "id": "25",
+    "tier": 3,
+    "name": "Uraz prawej ręki",
+    "effects": [
+      "R",
+      "Ur"
+    ],
+    "text": "Nie możesz korzystać z prawej ręki. Wypuszczasz trzymane w niej przedmioty. Wymaga leczenia.",
+    "icons": [
+      "R",
+      "reka_prawa"
+    ],
+    "image": "cards/25.webp",
+    "text_lines": [
+      "Nie możesz korzystać z prawej",
+      "ręki. Wypuszczasz trzymane",
+      "w niej przedmioty.",
+      "Wymaga leczenia."
+    ],
+    "max_body_size": 90
+  },
+  {
+    "id": "26",
+    "tier": 3,
+    "name": "Uraz lewej ręki",
+    "effects": [
+      "R",
+      "Ur"
+    ],
+    "text": "Nie możesz korzystać z lewej ręki. Wypuszczasz trzymane w niej przedmioty. Wymaga leczenia.",
+    "icons": [
+      "R",
+      "reka_lewa"
+    ],
+    "image": "cards/26.webp",
+    "text_lines": [
+      "Nie możesz korzystać z lewej",
+      "ręki. Wypuszczasz trzymane",
+      "w niej przedmioty.",
+      "Wymaga leczenia."
+    ],
+    "max_body_size": 90
+  },
+  {
+    "id": "27",
+    "tier": 3,
+    "name": "Krwawa zapaść",
+    "effects": [
+      "R",
+      "N",
+      "Kr"
+    ],
+    "text": "Tracisz przytomność i krwawisz.",
+    "icons": [
+      "R",
+      "N",
+      "Kr"
+    ],
+    "image": "cards/27.webp"
+  },
+  {
+    "id": "28",
+    "tier": 3,
+    "name": "Głęboka rana",
+    "effects": [
+      "RR"
+    ],
+    "text": "2 rany.",
+    "icons": [
+      "RR"
+    ],
+    "image": "cards/28.webp"
+  },
+  {
+    "id": "29",
+    "tier": 3,
+    "name": "Uraz nogi",
+    "effects": [
+      "R",
+      "Ur"
+    ],
+    "text": "Poruszanie się kosztuje akcję główną.",
+    "icons": [
+      "R",
+      "noga"
+    ],
+    "image": "cards/29.webp"
+  },
+  {
+    "id": "30",
+    "tier": 3,
+    "name": "Krwawa zapaść",
+    "effects": [
+      "R",
+      "N",
+      "Kr"
+    ],
+    "text": "Tracisz przytomność i krwawisz.",
+    "icons": [
+      "R",
+      "N",
+      "Kr"
+    ],
+    "image": "cards/30.webp"
+  },
+  {
+    "id": "31",
+    "tier": 4,
+    "name": "Odmowa śmierci",
+    "effects": [
+      "R",
+      "Kr",
+      "F"
+    ],
+    "text": "Krwawienie. Masz ułatwienie do ataku przeciwko sprawcy w następnej akcji.",
+    "icons": [
+      "R",
+      "Kr",
+      "F"
+    ],
+    "image": "cards/31.webp"
+  },
+  {
+    "id": "32",
+    "tier": 4,
+    "name": "Zniszczenie osłony",
+    "effects": [
+      "EE"
+    ],
+    "text": "Rozpatrz pierwszy pasujący efekt:\nTarcza: zniszczenie.\nPancerz: kość o stopień niżej i 1 rana.\nBrak ochrony: 2 rany.",
+    "icons": [
+      "EE"
+    ],
+    "image": "cards/32.webp"
+  },
+  {
+    "id": "33",
+    "tier": 4,
+    "name": "Zniszczenie osłony",
+    "effects": [
+      "EE"
+    ],
+    "text": "Rozpatrz pierwszy pasujący efekt:\nTarcza: zniszczenie.\nPancerz: kość o stopień niżej i 1 rana.\nBrak ochrony: 2 rany.",
+    "icons": [
+      "EE"
+    ],
+    "image": "cards/33.webp"
+  },
+  {
+    "id": "34",
+    "tier": 4,
+    "name": "Głęboka rana",
+    "effects": [
+      "RR"
+    ],
+    "text": "2 rany.",
+    "icons": [
+      "RR"
+    ],
+    "image": "cards/34.webp"
+  },
+  {
+    "id": "35",
+    "tier": 4,
+    "name": "Wstrząs",
+    "effects": [
+      "R",
+      "N",
+      "P"
+    ],
+    "text": "Tracisz przytomność. Rzuć k4: 1 Fobia, 2 Amnezja, 3 Doświadczenie mistyczne, 4 Inne (ustal z MG).",
+    "icons": [
+      "R",
+      "N",
+      "P"
+    ],
+    "text_lines": [
+      "Tracisz przytomność. Rzuć k4:",
+      "1 Fobia, 2 Amnezja,",
+      "3 Doświadczenie mistyczne,",
+      "4 Inne (ustal z MG)."
+    ],
+    "image": "cards/35.webp"
+  },
+  {
+    "id": "36",
+    "tier": 4,
+    "name": "Krwawa zapaść",
+    "effects": [
+      "R",
+      "N",
+      "Kr"
+    ],
+    "text": "Tracisz przytomność i krwawisz.",
+    "icons": [
+      "R",
+      "N",
+      "Kr"
+    ],
+    "image": "cards/36.webp"
+  },
+  {
+    "id": "37",
+    "tier": 4,
+    "name": "Głęboka rana",
+    "effects": [
+      "RR"
+    ],
+    "text": "2 rany.",
+    "icons": [
+      "RR"
+    ],
+    "image": "cards/37.webp"
+  },
+  {
+    "id": "38",
+    "tier": 4,
+    "name": "Zmasakrowana twarz",
+    "effects": [
+      "R",
+      "Ur"
+    ],
+    "text": "Rzuć k4. Uszkodzenie: 1 – oka, 2 – nosa, 3 – ucha, 4 – szczęki. Może być trwałe przy nieudanym leczeniu.",
+    "icons": [
+      "R",
+      "twarz"
+    ],
+    "image": "cards/38.webp",
+    "text_lines": [
+      "Rzuć k4. Uszkodzenie: 1 – oka,",
+      "2 – nosa, 3 – ucha, 4 – szczęki.",
+      "Może być trwałe przy",
+      "nieudanym leczeniu."
+    ]
+  },
+  {
+    "id": "39",
+    "tier": 4,
+    "name": "Amputacja",
+    "effects": [
+      "RR",
+      "Kr",
+      "Ur"
+    ],
+    "text": "Tracisz część ciała. 1k4: 1 prawa dłoń, 2 lewa dłoń, 3 prawa stopa, 4 lewa stopa.",
+    "icons": [
+      "RR",
+      "Kr",
+      "amputacja"
+    ],
+    "image": "cards/39.webp",
+    "text_lines": [
+      "Tracisz część ciała. 1k4:",
+      "1 prawa dłoń, 2 lewa dłoń,",
+      "3 prawa stopa, 4 lewa stopa."
+    ]
+  },
+  {
+    "id": "40",
+    "tier": 4,
+    "name": "Śmierć",
+    "effects": [
+      "Ś"
+    ],
+    "text": "Natychmiastowa śmierć.",
+    "icons": [
+      "smierc"
+    ],
+    "image": "cards/40.webp"
+  }
+]

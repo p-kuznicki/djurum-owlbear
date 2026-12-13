@@ -1,0 +1,15 @@
+{
+  "name": "Djurum – Obrażenia",
+  "version": "0.1.1",
+  "manifest_version": 1,
+  "description": "Karty ran Djurum: losowanie, wspólny podgląd i leczenie.",
+  "icon": "https://p-kuznicki.github.io/djurum-owlbear/icon.svg",
+  "background_url": "https://p-kuznicki.github.io/djurum-owlbear/background.html",
+  "action": {
+    "title": "Djurum – Obrażenia",
+    "icon": "https://p-kuznicki.github.io/djurum-owlbear/icon.svg",
+    "popover": "https://p-kuznicki.github.io/djurum-owlbear/action.html",
+    "height": 100,
+    "width": 270
+  }
+}
