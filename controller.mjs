@@ -59,11 +59,19 @@ export function createController({engine,state,screen,save,open,close,sendReveal
   enqueue({...event,instanceId:instance?.id});
   await sendReveal(event).catch(onError);
  }
+ async function addWound(){
+  // Direct R: no draw, public reveal or broadcast. Persist exactly one independent card.
+  const instance=engine.makeInstance(engine.cards.get("07"));
+  instance.pos=findPos(state,await screen(),CARD_SIZE);
+  state.cards.push(instance);await save(state);
+  await showCard(instance);
+ }
  async function command(msg){
   if(!msg||typeof msg!=="object")return;
   if(msg.type==="restore")return restore();
   if(msg.type==="unhover"){if(hoverId===msg.id)await clearHover();return;}
   if(msg.type==="draw")return draw(Number(msg.tier));
+  if(msg.type==="add-wound")return addWound();
   if(msg.type==="move"&&msg.key==="panel"){
    if(!Number.isFinite(msg.dx)||!Number.isFinite(msg.dy))return;
    state.panel={x:state.panel.x+msg.dx,y:state.panel.y+msg.dy};

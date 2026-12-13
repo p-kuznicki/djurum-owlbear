@@ -32,3 +32,9 @@ button:focus-visible,[tabindex]:focus-visible{outline:2px solid #e8c67f;outline-
 .damage-action .ranges button{padding:9px 2px}
 #startup-status{font-size:11px;line-height:13px;margin-top:3px;color:#d4c3a7;overflow-wrap:anywhere}
 #startup-status.error-message{color:#ffb7a5}
+
+.damage-heading{display:flex;align-items:center;justify-content:space-between;margin-bottom:7px;min-height:22px}
+.damage-heading h1{margin:0}
+.add-wound{display:inline-flex;align-items:center;justify-content:center;gap:3px;height:24px;padding:1px 5px;border:1px solid #8e6655;border-radius:4px;color:#dc6052;background:#3a2825;line-height:1;font-size:16px;font-weight:750}
+.add-wound svg{width:15px;height:17px;display:block}
+.add-wound:hover:not(:disabled){background:#674038;color:#f28d7e}

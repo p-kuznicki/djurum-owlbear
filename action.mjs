@@ -1,7 +1,7 @@
 import OBR,{ready} from "./sdk.mjs";
 import {bounded} from "./ready.mjs";
 import {COMMAND,PREFIX} from "./config.mjs";
-const buttons=[...document.querySelectorAll("button[data-tier]")];
+const buttons=[...document.querySelectorAll("button[data-tier],button[data-command]")];
 const status=document.getElementById("startup-status");
 const ACK=PREFIX+"/ack";
 let seq=0,connectionId;
@@ -29,7 +29,7 @@ try{
  buttons.forEach(b=>b.disabled=false);
  for(const b of buttons)b.addEventListener("click",async()=>{
   buttons.forEach(x=>x.disabled=true);
-  try{await request("draw",{tier:Number(b.dataset.tier)},5000);status.textContent=""}
+  try{await (b.dataset.command==="add-wound"?request("add-wound",{},5000):request("draw",{tier:Number(b.dataset.tier)},5000));status.textContent=""}
   catch(e){status.textContent=e.message;status.classList.add("error-message");console.error("Djurum:",e)}
   finally{setTimeout(()=>buttons.forEach(x=>x.disabled=false),500)}
  });
