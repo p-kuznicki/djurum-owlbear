@@ -1,0 +1,40 @@
+:root{color-scheme:dark;font-family:system-ui,-apple-system,Segoe UI,sans-serif;color:#f5eee2;font-size:14px}
+*{box-sizing:border-box}html,body{margin:0;width:100%;height:100%;background:transparent;overflow:hidden}button{font:inherit;cursor:pointer}button:disabled{opacity:.55;cursor:default}
+button:focus-visible,[tabindex]:focus-visible{outline:2px solid #e8c67f;outline-offset:-2px}
+#root{width:100%;height:100%;margin:0}.status{background:#28251f;border:1px solid #685743;border-radius:6px;padding:8px;font-size:12px}
+.panel,.card{cursor:grab;touch-action:none;user-select:none;-webkit-user-select:none}.dragging{cursor:grabbing!important;opacity:.7}
+.panel{padding:10px 11px;background:#28251f;border:1px solid #635644;border-radius:8px;box-shadow:0 2px 6px #0006}
+.panel h1{font-size:15px;font-weight:650;margin:0 0 8px;line-height:18px}
+.ranges{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:5px}
+.ranges button{padding:9px 2px;border:0;border-radius:4px;color:#fff;font-size:15px;font-weight:750;line-height:18px;white-space:nowrap;box-shadow:inset 0 1px #fff3}
+.ranges button:hover:not(:disabled){filter:brightness(1.15)}
+.tier1{background:#487c49}.tier2{color:#211b0d!important;background:#d9bd46}.tier3{background:#c77729}.tier4{background:#a7453c}
+.card{position:relative;border-radius:6px;overflow:hidden;color:#342316;background:#d2ae6b}
+.art{display:block;width:100%;height:100%;object-fit:contain;pointer-events:none;border-radius:5px}
+.card-x{position:absolute;top:3px;right:3px;width:25px;height:25px;display:grid;place-items:center;padding:0;border-radius:50%;border:1px solid #b69a67;background:#30251a;color:#f9edda;font:700 19px/1 system-ui,sans-serif;box-shadow:0 2px 6px #0004}
+.card-x:hover{background:#963d32;color:#fff}
+.card.collapsed{display:flex;align-items:center;padding:7px 32px 7px 9px;gap:8px;background:#e8c98e;border:1px solid #ac8d55}
+.collapsed .title{flex:1;min-width:0;font:700 14px/1.2 Georgia,serif;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.wounds{font:800 14px/1 system-ui,sans-serif;color:#7a2c20;white-space:nowrap}
+.collapsed .card-x{top:50%;right:5px;transform:translateY(-50%);width:22px;height:22px;font-size:17px;border-radius:4px;box-shadow:none;background:transparent;color:#654724;border:none}
+.collapsed .card-x:hover{background:#963d32;color:#fff}
+.card.gear{padding:7px;background:#28251f;color:#f5e6cf;border:1px solid #6c5a40}.gear .art{height:auto;max-height:171px}
+.gear-controls{display:flex;flex-direction:column;gap:4px;margin-top:6px;cursor:default}
+.gear-controls strong{font-size:12px;color:#d4c3a7}
+.gear-choice,.restore{border:1px solid #726141;background:#3d3221;color:#f8ecd9;padding:7px;font-size:12px;border-radius:4px;text-align:left}
+.gear-choice:hover,.restore:hover{background:#685338}
+.reveal{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;background:transparent}
+.draw-name{font:750 clamp(20px,4vw,27px)/1.1 system-ui,sans-serif;letter-spacing:.025em;color:#fff9eb;text-shadow:0 2px 6px #000,0 1px 3px #000;text-align:center;max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;padding:3px}
+.reveal .art{height:auto;max-height:calc(100% - 39px);filter:drop-shadow(0 4px 8px #0008)}
+.action{padding:12px 8px;display:grid;place-items:center}.restore{width:100%;text-align:center;font-size:14px}
+.damage-action{display:block;padding:7px 10px 6px}
+.damage-action h1{font-size:15px;margin:0 0 7px;font-weight:650;line-height:18px}
+.damage-action .ranges button{padding:9px 2px}
+#startup-status{font-size:11px;line-height:13px;margin-top:3px;color:#d4c3a7;overflow-wrap:anywhere}
+#startup-status.error-message{color:#ffb7a5}
+
+.damage-heading{display:flex;align-items:center;justify-content:space-between;margin-bottom:7px;min-height:22px}
+.damage-heading h1{margin:0}
+.add-wound{display:inline-flex;align-items:center;justify-content:center;gap:3px;height:24px;padding:1px 5px;border:1px solid #8e6655;border-radius:4px;color:#dc6052;background:#3a2825;line-height:1;font-size:16px;font-weight:750}
+.add-wound svg{width:15px;height:17px;display:block}
+.add-wound:hover:not(:disabled){background:#674038;color:#f28d7e}
